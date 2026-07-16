@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fleesch | Admin</title>
+    <meta
+      name="description"
+      content="Demo admin page for viewing all users, carts, orders, and menu items."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="admin-page" data-page="admin">
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Fleesch home">
+          <span class="brand-mark">F</span>
+          <span>
+            <strong>Fleesch</strong>
+            <small>Online chicken delivery</small>
+          </span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="cart.html">Cart</a>
+          <a href="orders.html">History</a>
+        </nav>
+
+        <a class="auth-link" href="login.html">Switch user</a>
+      </header>
+
+      <main class="admin-layout">
+        <section class="admin-summary">
+          <p class="eyebrow">Admin</p>
+          <h1>Demo dashboard</h1>
+          <p class="lead">
+            Review every stored demo user, their carts, and their order history.
+          </p>
+
+          <div class="admin-card">
+            <h3>Menu items</h3>
+            <p id="adminMenuCount">0 items</p>
+            <div id="adminMenuList" class="admin-menu-list"></div>
+          </div>
+        </section>
+
+        <section class="admin-panel">
+          <div class="cart-panel-head">
+            <div>
+              <p class="eyebrow">Users</p>
+              <h2>Stored demo accounts</h2>
+            </div>
+            <span class="tag" id="adminUserCount">0 users</span>
+          </div>
+
+          <div id="adminList" class="admin-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/data/menu.js"></script>
+    <script src="js/lib/state.js"></script>
+    <script src="js/lib/ui.js"></script>
+    <script src="js/lib/auth.js"></script>
+    <script src="js/pages/admin.js"></script>
+  </body>
+</html>

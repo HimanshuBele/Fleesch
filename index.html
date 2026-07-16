@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fleesch | Online Chicken Delivery</title>
+    <meta
+      name="description"
+      content="Fleesch delivers hot, crispy chicken meals straight to your door. Order online in minutes."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="home">
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Fleesch home">
+          <span class="brand-mark">F</span>
+          <span>
+            <strong>Fleesch</strong>
+            <small>Online chicken delivery</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+
+        <nav id="site-nav" class="nav-links">
+          <a href="#menu">Menu</a>
+          <a href="#why">Why Fleesch</a>
+          <a href="#order">Order</a>
+          <a href="orders.html">History</a>
+          <a href="admin.html">Admin</a>
+        </nav>
+
+        <div id="authSlot" class="auth-slot" aria-live="polite"></div>
+
+        <a class="cart-badge" href="cart.html">
+          Cart
+          <span id="cartCount">0</span>
+        </a>
+      </header>
+
+      <main id="home">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Fresh. Fast. Flaming hot.</p>
+            <h1>Chicken delivery made for hungry people.</h1>
+            <p class="lead">
+              Fleesch brings crispy fried chicken, grilled wraps, spicy wings,
+              and family boxes to your door with quick ordering and live updates.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#menu">See the menu</a>
+              <a class="button secondary" href="#order">Start an order</a>
+            </div>
+            <ul class="hero-stats" aria-label="Fleesch highlights">
+              <li><strong>25 min</strong><span>average delivery</span></li>
+              <li><strong>4.9/5</strong><span>customer rating</span></li>
+              <li><strong>100%</strong><span>fresh made</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <span>Today's pick</span>
+              <strong>Hot Chicken Box</strong>
+            </div>
+            <div class="hero-plate" aria-hidden="true">
+              <span class="plate-piece piece-one"></span>
+              <span class="plate-piece piece-two"></span>
+              <span class="plate-piece piece-three"></span>
+            </div>
+            <div class="hero-card-footer">
+              <div>
+                <span>Starts at</span>
+                <strong>₹999</strong>
+              </div>
+              <button class="mini-button" data-add-item="Classic Crunch Box">Add to cart</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="menu" class="section-block">
+          <div class="section-header-row">
+            <div class="section-heading">
+              <p class="eyebrow">Popular menu</p>
+              <h2>Built around chicken that actually tastes like chicken.</h2>
+            </div>
+            <div class="tag">Categories</div>
+          </div>
+          <div id="categoryStrip" class="category-strip"></div>
+          <div id="menuGrid" class="menu-grid"></div>
+        </section>
+
+        <section id="why" class="section-block split-section">
+          <div class="split-card accent">
+            <p class="eyebrow">Why Fleesch</p>
+            <h2>Simple ordering, big flavor, no fuss.</h2>
+            <p>
+              Choose your meal, add sides, and get a clean checkout flow that
+              works on mobile and desktop.
+            </p>
+          </div>
+          <div class="feature-list">
+            <article>
+              <h3>Fast prep</h3>
+              <p>Meals are cooked after you order, so everything arrives fresh.</p>
+            </article>
+            <article>
+              <h3>Easy delivery</h3>
+              <p>Track your order status from placed to on the way.</p>
+            </article>
+            <article>
+              <h3>Family packs</h3>
+              <p>Shareable boxes for groups, parties, and late-night cravings.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="order" class="section-block order-section">
+          <div class="section-heading">
+            <p class="eyebrow">Start your order</p>
+            <h2>Tell us where to deliver.</h2>
+          </div>
+          <form id="orderForm" class="order-form">
+            <label>
+              Full name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Phone number
+              <input type="tel" name="phone" placeholder="Your phone number" required />
+            </label>
+            <label>
+              Delivery address
+              <input type="text" name="address" placeholder="Street, city" required />
+            </label>
+            <label>
+              Order note
+              <textarea name="note" rows="4" placeholder="Extra spicy, no onions, etc."></textarea>
+            </label>
+            <button class="button primary full-width" type="submit">Place order</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Fleesch - online chicken delivery</p>
+        <a href="#home">Back to top</a>
+      </footer>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/data/menu.js"></script>
+    <script src="js/lib/state.js"></script>
+    <script src="js/lib/ui.js"></script>
+    <script src="js/lib/auth.js"></script>
+    <script src="js/pages/home.js"></script>
+  </body>
+</html>

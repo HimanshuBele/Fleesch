@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fleesch | Demo Login</title>
+    <meta
+      name="description"
+      content="Sign in with a demo account to keep your Fleesch cart and order history private."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="login-page" data-page="login">
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Fleesch home">
+          <span class="brand-mark">F</span>
+          <span>
+            <strong>Fleesch</strong>
+            <small>Online chicken delivery</small>
+          </span>
+        </a>
+        <a class="auth-link" href="index.html">Browse site</a>
+        <a class="auth-link" href="admin.html">Admin</a>
+      </header>
+
+      <main class="login-layout">
+        <section class="login-hero">
+          <p class="eyebrow">Demo login</p>
+          <h1>Keep every user private.</h1>
+          <p class="lead">
+            Each demo account gets its own cart and order history in this browser.
+          </p>
+        </section>
+
+        <section class="login-card">
+          <p id="loginHint" class="login-hint"></p>
+          <form id="loginForm" class="login-form">
+            <label>
+              Username
+              <input type="text" name="username" placeholder="e.g. ravi" autocomplete="username" />
+            </label>
+            <label>
+              Password
+              <input type="password" name="password" placeholder="Any password" autocomplete="current-password" />
+            </label>
+            <button class="button primary full-width" type="submit">Log in</button>
+            <p id="loginMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/lib/state.js"></script>
+    <script src="js/lib/ui.js"></script>
+    <script src="js/lib/auth.js"></script>
+    <script src="js/pages/login.js"></script>
+  </body>
+</html>

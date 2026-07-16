@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fleesch | Order History</title>
+    <meta
+      name="description"
+      content="See your old Fleesch orders, totals, and delivery details in one place."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="orders-page" data-page="orders">
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Fleesch home">
+          <span class="brand-mark">F</span>
+          <span>
+            <strong>Fleesch</strong>
+            <small>Online chicken delivery</small>
+          </span>
+        </a>
+
+        <nav id="site-nav" class="nav-links">
+          <a href="index.html#menu">Menu</a>
+          <a href="index.html#order">Order</a>
+          <a href="cart.html">Cart</a>
+          <a href="admin.html">Admin</a>
+        </nav>
+
+        <div id="authSlot" class="auth-slot" aria-live="polite"></div>
+
+        <a class="cart-badge" href="cart.html">
+          Cart
+          <span id="cartCount">0</span>
+        </a>
+      </header>
+
+      <main class="orders-layout">
+        <section class="cart-hero">
+          <p class="eyebrow">Order history</p>
+          <h1>Your old Fleesch orders.</h1>
+          <p class="lead">
+            Review past orders, totals, and delivery details from this browser session.
+          </p>
+        </section>
+
+        <section class="orders-panel">
+          <div class="cart-panel-head">
+            <div>
+              <p class="eyebrow">Saved orders</p>
+              <h2>Completed deliveries</h2>
+            </div>
+            <button id="clearOrdersButton" class="button secondary" type="button">Clear history</button>
+          </div>
+
+          <div id="ordersEmptyState" class="cart-empty">
+            <h3>No order history yet.</h3>
+            <p>Place an order from the checkout form and it will appear here.</p>
+            <a class="button primary" href="index.html#order">Go to checkout</a>
+          </div>
+
+          <div id="ordersList" class="orders-list"></div>
+          <p id="ordersMessage" class="form-message" aria-live="polite"></p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Fleesch - online chicken delivery</p>
+        <a href="index.html">Back to home</a>
+      </footer>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/data/menu.js"></script>
+    <script src="js/lib/state.js"></script>
+    <script src="js/lib/ui.js"></script>
+    <script src="js/lib/auth.js"></script>
+    <script src="js/pages/orders.js"></script>
+  </body>
+</html>
